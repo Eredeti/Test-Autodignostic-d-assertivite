@@ -1,0 +1,33 @@
+<html>
+    <head>
+        <title>Test Auto Diagnostic d'assertivite</title>
+        <meta charset="utf-8">
+        
+        <link rel="stylesheet" href="style.css">
+
+        <script src="jquery-3.7.1.min.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+        <script src="https://cdn.jsdelivr.net/npm/chartjs-plugin-datalabels@2.2.0"></script>
+        <script src="script.js"></script>
+    </head>
+    <body>
+        <div id="compteur">compteur</div>
+        <div id="question">
+            Question
+        </div>
+        <div id="v">
+            <button id="bv">Plutôt VRAI</button>
+        </div>
+        <div id="f">
+            <button id="bf">Plutôt FAUX</button>
+        </div>
+        <div id="reponse">
+            <p style="background-color: rgba(255, 99, 132, 0.6)">Fuite</p>
+            <p style="background-color: rgba(54, 162, 235, 0.6);">Attaque</p>
+            <p style="background-color: rgba(255, 206, 86, 0.6);">Manipulation</p>
+            <p style="background-color: rgba(75, 192, 192, 0.6);">Assertive</p>
+        </div>
+
+        <canvas id="myChart" width="800" height="400" style="margin-top: 30px;"></canvas>
+    </body>
+</html>
